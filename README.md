@@ -1,6 +1,7 @@
-# Bedtime Bridge shortcuts
+<!-- DRAFT for review (v0.5.4 item 34). Goes to bedtime-bridge-shortcuts as README.md once the owner OKs it.
+     Screenshot placeholders are marked 📷; the images go in docs/images/ in that repo. -->
 
-> 🌐 **[See the website](https://2tk785fryr-tech.github.io/bedtime-bridge-shortcuts/)**
+# Bedtime Bridge shortcuts
 
 **Up on time, every time.**
 
@@ -21,8 +22,9 @@ A shortcut only works with the app it was made for.
 
 ## Start here: which ones do you need?
 
-It depends on how you chose to have your alarms set (the app asks during setup, and it's in
-**Settings → How alarms get set**):
+It depends on how you chose to have your alarms set. The app asks during setup; to change it later,
+open **Settings → How alarms get set** (**Going to bed → How alarms get set** when Settings is
+grouped):
 
 | You chose | Shortcuts you need |
 |---|---|
@@ -47,7 +49,7 @@ There are two kinds:
    shortcut. You set the automation up once; after that it runs on its own.
 
 Every shortcut tells the app when it started and finished, so the app can show a tick and you can
-see it in **Settings → The app → History**.
+see it in **Settings → The app → History** (**Advanced → History** when Settings is grouped).
 
 ---
 
@@ -88,7 +90,8 @@ can add your own steps.
 
 ### 4. Test it
 
-In the app, open the shortcut's card (**Settings → How alarms get set**, or the setup page) and
+In the app, open the shortcut's card (**Settings → How alarms get set**, or **Going to bed → How
+alarms get set** when Settings is grouped, or the setup page) and
 tap **Test it**. The card shows a tick when the app sees the shortcut ran.
 
 > 📷 *Screenshot: a card with its tick*
@@ -136,8 +139,8 @@ Sleep Focus automation with [Bedtime](#bedtime) follows you instead.
 
 ### Bedtime
 
-Watches for `RUN_BEDTIME`. Sets tonight's alarms (offers to pick a time if nothing is found),
-turns on Sleep Focus and says tomorrow's plan.
+Watches for `RUN_BEDTIME`. Sets tonight's alarms without asking anything, turns on Sleep Focus
+and says tomorrow's plan.
 
 | App Store | Beta |
 |---|---|
@@ -251,8 +254,8 @@ announcement. Late: everything, plus a call or message to someone you trust.
   - Check **Message contains** matches the word exactly, capitals included.
   - Low Power Mode and Focus modes don't stop automations, but turning off the app's
     notifications does: **Settings → Notifications → Bedtime Bridge → Allow Notifications** on.
-  - In the app, **Settings → The app → History** shows whether the command was sent and whether
-    the shortcut reported back.
+  - In the app, **Settings → The app → History** (**Advanced → History** when Settings is grouped)
+    shows whether the command was sent and whether the shortcut reported back.
 - **The app never opens Shortcuts by itself.** It only does when you tap a button like Get it or
   Test it.
 - The shortcuts are signed so anyone can add them.
